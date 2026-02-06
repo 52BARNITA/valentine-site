@@ -1,7 +1,7 @@
 const questions = [
 {
     question: "Who is absolute 'Boss' in this relationship?",
-    options: ["Obviously Me", "Me", "My Mom"],
+    options: ["Obviously You", "Me", "My Mom"],
     answer: 0
 },
 {
