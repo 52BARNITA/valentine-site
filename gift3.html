@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories</title>
+<link rel="stylesheet" href="style.css">
+<style>
+h1{
+    text-align: center;
+    color: #6a033a;
+}
+.container{
+    display: grid;
+    grid-template-rows: 3;
+}
+.card-box{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    padding: 20px;
+}
+.card{
+   padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    background-color: rgb(250, 236, 190);
+}
+.card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.card img{
+    width: 100%;      /* 💥 card ke full width */
+    height: 180px;    /* same height for all cards */
+    object-fit: cover; /* crop nicely, no distortion */
+    border-radius: 10px;
+}
+button{
+   width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1.1rem;
+    color: white;
+  background: linear-gradient(45deg,#1e0ff7,#8f0347);
+    box-shadow: 0 8px 20px rgba(255,20,147,0.4);
+    transition: 0.3s;
+    
+}
+
+.btn{
+    text-align: center;
+    display: block;
+    margin: auto;
+}
+
+.btn a{
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: cornsilk;
+    font-weight:lighter;
+}
+
+.btn button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(255,20,147,0.6);
+}
+@media(max-width: 768px){
+    .card-box{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 480px){
+    .card-box{
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Our Memories</h1>
+<div class="card-box">
+ <div class="card">
+    <img src="./Images/1.jpg" alt="sweet hello">
+    <h3>Sweet Hello</h3>
+ </div>
+ <div class="card">
+    <img src="./Images/2.jpg" alt="sweet hello">
+    <h3>Only Us</h3>
+ </div>
+ <div class="card">
+    <img src="./Images/3.jpg" alt="sweet hello">
+    <h3>Peaceful sleep</h3>
+ </div>
+ <div class="card">
+    <img src="./Images/4.jpg" alt="sweet hello">
+    <h3>Beautiful Day</h3>
+ </div>
+ <div class="card">
+    <img src="./Images/5.jpg" alt="sweet hello">
+    <h3>Perfect Day</h3>
+ </div>
+ <div class="card">
+    <img src="./Images/6.jpg" alt="sweet hello">
+    <h3>Our Happiness</h3>
+ </div>
+</div>
+<button class="btn"><a href="gifts.html">Back</a></button>
+</div>
+</body>
+</html>

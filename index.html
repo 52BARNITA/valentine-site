@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love with code-craft</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="loverain.css">
+</head>
+<body>
+<div id="heartContainer"></div>
+<div class="container">
+<div class="video-box">
+        <video controls autoplay muted loop
+src="./video/mine.mp4" type="video/mp4">        
+Your browser does not support video
+</video> </div>        <div class="box">
+    <h1>Will you be mine 🥹?</h1>
+            <p>Life is an incredible journey and I want to spend every single second of it with you ☺️.</p>
+        <div class="btn">
+            <button id="btn1"><a href="proposal.html">Yes</a></button>
+            <button id="btn2"><a href="reject.html">No</a></button>
+        </div>
+        </div>
+    </div>
+<script>
+/*---- snowfall animation magic ----*/
+const container = document.getElementById("heartContainer");
+
+function createHeart() {
+  const heart = document.createElement("span");
+  heart.innerText = "💗";
+  heart.classList.add("heart");
+
+  // random horizontal position
+  heart.style.left = Math.random() * window.innerWidth + "px";
+
+  // random size
+  heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+
+  // random speed
+  const duration = Math.random() * 3 + 2;
+  heart.style.animationDuration = duration + "s";
+
+  container.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, duration * 1000)
+}
+
+// continuous snowfall
+setInterval(createHeart, 200);
+</script>
+</body>
+</html>

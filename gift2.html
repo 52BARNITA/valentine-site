@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+/* 🌸 Page background */
+body{
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg,#ffe6f2,#ffd6ec,#ffc2e3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* 🌸 Center layout */
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+/* 💌 Letter Card */
+.letter{
+    max-width: 600px;
+    width: 90%;
+    padding: 30px;
+    margin: 25px;
+    border-radius: 20px;
+
+    /* glass effect */
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(14px);
+
+    box-shadow: 0 15px 40px rgba(255, 105, 180, 0.25);
+
+    line-height: 1.8;
+    font-size: 17px;
+
+    transition: 0.4s;
+
+    /* floating animation */
+    animation: float 3s ease-in-out infinite;
+}
+
+/* hover cute lift */
+.letter:hover{
+    transform: translateY(-6px) scale(1.02);
+}
+
+/* 🌟 floating animation */
+@keyframes float{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(-8px); }
+}
+
+h1{
+    margin-bottom: 20px;
+    color:#6a033a;
+    font-size: 2rem;
+}
+button{
+    margin-top: 20px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border:none;
+    font-size: 1.1rem;
+    color:white;
+    cursor:pointer;
+    background: linear-gradient(45deg,#ff4da6,#ff1493);
+    box-shadow: 0 8px 20px rgba(255,20,147,0.4);
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: scale(1.12);
+    box-shadow: 0 12px 30px rgba(255,20,147,0.6);
+}
+
+button a{
+    text-decoration:none;
+    color:white;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>A Letter For You 🥹</h1>
+    <div class="letter">
+        <p>My <b>Dear ❤️,</b></p>
+
+<p>
+You walked into my life quietly…  
+but stayed like my forever.  
+</p>
+
+<p>
+Even when we fight, tease, or act silly…  
+my heart still chooses you every single time.
+</p>
+
+<p>
+You are not just my love,  
+you are my home. 🏡💖
+</p>
+
+<p><b>Forever yours — always & always 🥰</b></p>
+    </div>
+<button><a href="gifts.html">Back</a></button>
+</div>
+</body>
+</html>

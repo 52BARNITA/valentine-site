@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal Page</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#stickerContainer{
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.heart {
+  position: absolute;
+  font-size: 24px;
+  animation: floatUp 2s ease-out forwards;
+}
+
+h2{
+  font-size: 28px;
+  color: #6a033a;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-150px);
+    opacity: 0;
+  }
+}
+</style>
+<link rel="stylesheet" href="loverain.css">
+</head>
+<body>
+<div id="heartContainer"></div>
+<div class="container">
+<div class="video-box">
+        <video controls autoplay muted loop
+src="./video/proposal.mp4" type="video/mp4">        
+Your browser does not support video
+</video> </div>
+<div class="box">
+        <h2>Happy Valentines Day Baby!💍</h2>
+        <p>Every seconds with you is a celbration. You are the spark that makes my world so much brighter!</p>
+        <div class="btn">
+            <button id="btn-gift"><a href="gifts.html">See My Gifts →</a></button>
+        </div>
+      </div>
+    </div>
+<script>
+const container = document.getElementById("heartContainer");
+
+function createHeart() {
+  const heart = document.createElement("span");
+  heart.innerText = "💝";
+  heart.classList.add("heart");
+
+  // random horizontal position
+  heart.style.left = Math.random() * window.innerWidth + "px";
+
+  // random size
+  heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+
+  // random speed
+  const duration = Math.random() * 3 + 2;
+  heart.style.animationDuration = duration + "s";
+
+  container.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, duration * 1000)
+}
+
+// continuous snowfall
+setInterval(createHeart, 200);
+</script>
+</body>
+</html>

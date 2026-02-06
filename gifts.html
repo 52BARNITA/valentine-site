@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gifts</title>
+<link rel="stylesheet" href="loverain.css">
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg,#ffe6f2,#ffd6ec,#ffc2e3);
+}
+.gift-section{
+    width: 90%;
+    max-width: 1000px;
+    min-height: 50vh;
+
+    margin: 50px auto;
+    padding: 40px;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+
+    padding: 50px;
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.image{
+    width: 90px;
+    transition: 0.3s;
+}
+.center:hover .image{
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.center{
+    width: 200px;
+    height: 170px;
+
+    border-radius: 20px;
+    background: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.35s ease;
+    cursor: pointer;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    animation: float 3s ease-in-out infinite;
+}
+
+.center:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 35px rgba(255,105,180,0.4);
+}
+
+h4{
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 10px;
+}
+h4 a{
+    text-decoration: none;
+    text-align: center;
+}
+
+button{
+   width: 150px;
+    height: 50px;
+    border-radius: 30px;
+    border: none;
+
+    font-size: 1.1rem;
+    color: white;
+
+    background: linear-gradient(45deg,#ff4da6,#ff1493);
+    box-shadow: 0 8px 20px rgba(255,20,147,0.4);
+
+    transition: 0.3s;
+}
+
+.btn{
+    text-align: center;
+}
+
+.btn a{
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: cornsilk;
+    font-weight:lighter;
+}
+
+.btn button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 12px 30px rgba(255,20,147,0.6);
+}
+@media(max-width:600px){
+    .gift-section{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .center{
+        width: 90%;
+    }
+}
+@keyframes float{
+    0%,100%{transform: translateY(0)}
+    50%{transform: translateY(-5px)}
+}
+</style>
+</head>
+<body>
+<div id="heartContainer"></div>  
+    <div class="gift-section">
+        <div class="gift1 center">
+        <img src="./Images/gift1.gif" alt="be mine sticker" class="image">
+        <h4><a href="gift1.html">Gift 1</a></h4>
+        </div>
+        <div class="gift2 center">
+        <img src="./Images/gift2.gif" alt="be mine sticker" class="image">
+        <h4><a href="gift2.html">Gift 2</a></h4>
+        </div>
+        <div class="gift3 center">
+        <img src="./Images/gift3.gif" alt="be mine sticker" class="image">
+        <h4><a href="gift3.html">Gift 3</a></h4>
+        </div>
+    </div>
+        <div class="btn">
+            <button><a href="finally.html">Finally</a></button>
+        </div>
+  </div>
+<script>
+const container = document.getElementById("heartContainer");
+
+function createHeart() {
+  const heart = document.createElement("span");
+  heart.innerText = "🌹";
+  heart.classList.add("heart");
+
+  // random horizontal position
+  heart.style.left = Math.random() * window.innerWidth + "px";
+
+  // random size
+  heart.style.fontSize = (Math.random() * 20 + 12) + "px";
+
+  // random speed
+  const duration = Math.random() * 4 + 1;
+  heart.style.animationDuration = duration + "s";
+
+  container.appendChild(heart);
+
+  setTimeout(() => {
+    heart.remove();
+  }, duration * 1000)
+}
+
+// continuous snowfall
+setInterval(createHeart, 200);
+</script>
+</body>
+</html>
